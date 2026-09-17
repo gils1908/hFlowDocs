@@ -4,6 +4,14 @@ Maintainers only: not published on help.hflow.pro. For each substantive change u
 
 ## Entries (newest first)
 
+### DOC-0091 (2026-09-16): Unpublish AI assistants from public help
+
+**Summary:** Hide **[AI assistants](/hflow/ai-assistant)** until the feature is turned on for a school. Marked `hidden: true` so the page is out of the Configuration sidebar, site search, sitemap, and AI assistant context (`noindex`). Direct URL stays available for the in-app `?` icon after AI Connector is on. Removed the September 2026 Release notes bullet. Copy on the hidden page now says hFlow support turns the feature on (no signed addendum). Remove the `hidden: true` line and restore the changelog bullet when the feature opens up.
+
+**Files (this repo):**
+
+- changed `hflow/ai-assistant.mdx`, `hflow/changelog.mdx`, `HELP_PAGE_LOG.md`
+
 ### DOC-0090 (2026-09-11): AI assistants roster list
 
 **Summary:** **[AI assistants](/hflow/ai-assistant)** now says staff can ask the assistant to list students they already see in hFlow. Teachers stay on assigned classes; administrators see the school roster.
